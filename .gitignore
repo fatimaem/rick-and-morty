@@ -1,0 +1,12 @@
+# Virtual environment
+venv/
+
+# Output files
+characters.json
+locations.json
+episodes.json
+
+# Python cache
+__pycache__/
+*.pyc
+
